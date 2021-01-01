@@ -73,9 +73,9 @@ A normal travel day is broken into the following sections
 
 ---
 
-## Explanations
+# Explanations
 
-### **The Traveling Day**
+## **The Traveling Day**
 
 These rules assume, that the player characters are traveling for several days through unsettled territory and won't have neither the luxury to rest in an inn or road hut each night, nor the safety of well secured civilization. A typical day of travel without any larger disruptions (such as combat or a detour to explore unexpected locations) consists of roughly 9-16 hours of activity, including 6-10 hours of actual travel:
 
@@ -104,7 +104,7 @@ consideration when planning your travel days.
 
 ---
 
-## Player activities
+# Player activities
 
 During a typical undisturbed traveling day, the players must make several choices for their characters. They must choose a travel pace and activity for each of the day's travel legs, as well as the camp activities for their midday and evening rests. Each of these decisions is detailed in the following steps.
 
